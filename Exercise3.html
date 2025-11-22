@@ -1,0 +1,84 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: darkgray;
+        }
+        .container{
+            display: flex;
+            flex-direction: column;
+            
+            justify-content: center;
+            height: 100vh;
+            gap: 10px;
+            
+        }
+        .header , .footer{
+            display: flex;
+            background-color: black;
+            color: wheat;
+            justify-content: space-around;
+            align-items: center;
+            height: 5em;
+        }
+        .main{
+            display: flex;
+            flex-direction: row;
+            gap: 10px;
+            height: 2.5em;
+            background-color: white;
+            padding: 10px;
+            border-radius: 5px;
+        }
+       .box{
+        display: flex;
+        border: 2px solid white;
+        background-color: rgb(192, 184, 184);
+        border-radius: 5px;
+        align-items: center;
+        padding: 5px;
+        
+       }
+       .item1{
+        display: flex;
+        flex-grow: 3;
+       }
+       .item2{
+        display: flex;
+        flex-grow: 1;
+       }
+       @media (min-width: 600px) and (max-width: 900px){
+        .header , .footer{
+            height: 2.5em;
+        }
+        .item1, .item2{
+            display: flex;
+            flex-grow: 2;
+        }
+       }
+       @media (max-width: 600px){
+        .header , .footer{
+            height: 2.5em;
+        }
+        .main{
+            display: flex;
+            flex-direction: column;
+            height: 5em;
+        }
+       }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">Respnsive Header</div>
+        <div class="main">
+            <div class="item1 box">Main content</div>
+            <div class="item2 box">Sliebar</div>
+        </div>
+        <div class="footer">footer</div>
+    </div>
+</body>
+</html>
